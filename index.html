@@ -3,86 +3,105 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sahir Enterprise</title>
+<title>Sahir Enterprise - Premium Phones</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f6fa;color:#222}
-header{background:#101c35;color:white;padding:22px 15px;text-align:center}
-header h1{margin:0;color:#20d5a0}
-header p{margin:8px 0 0}
-nav{background:#172947;padding:13px;text-align:center;color:white}
-.hero{text-align:center;padding:35px 15px;background:#dffaf1}
-.hero h2{color:#087d5b;font-size:27px}
-.container{padding:18px;max-width:900px;margin:auto}
-.products{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.card{background:white;border-radius:12px;padding:12px;box-shadow:0 2px 10px #ddd;text-align:center}
-.phone{font-size:65px;background:#edf1f7;padding:18px;border-radius:10px}
-.card h3{margin:12px 0 5px}
-.price{color:#079766;font-size:19px;font-weight:bold}
-button{background:#079766;color:white;border:0;padding:12px;border-radius:8px;width:100%;font-size:15px}
-.contact{background:#101c35;color:white;text-align:center;padding:25px;margin-top:25px}
-footer{text-align:center;padding:15px;background:#0b1426;color:white}
-@media(max-width:400px){.products{grid-template-columns:1fr}}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#101010;color:white}
+header{background:#080808;padding:22px 15px;text-align:center;border-bottom:2px solid #d6ad55}
+.logo{font-size:27px;font-weight:bold;color:#e5bd68}
+header p{color:#ccc;margin-top:7px;font-size:13px}
+nav{display:flex;justify-content:center;gap:22px;padding:15px;background:#181818}
+nav a{color:#e5bd68;text-decoration:none;font-weight:bold}
+.hero{text-align:center;padding:55px 15px;background:linear-gradient(135deg,#242018,#080808)}
+.hero h1{font-size:30px;color:#f0cb79;margin-bottom:12px}
+.hero p{color:#ddd;line-height:1.7}
+.hero a{display:inline-block;margin-top:20px;padding:12px 25px;background:#d6ad55;color:#111;text-decoration:none;border-radius:7px;font-weight:bold}
+.heading{text-align:center;color:#e5bd68;font-size:25px;margin:30px 0 20px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;padding:15px;max-width:900px;margin:auto}
+.card{background:#202020;border:1px solid #65502a;border-radius:12px;padding:12px;text-align:center}
+.phone{height:145px;background:#292929;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:65px;margin-bottom:12px}
+.card h3{color:#fff;margin:8px 0}
+.card p{color:#e5bd68;margin-bottom:12px}
+.card a{display:block;background:#d6ad55;color:#111;text-decoration:none;padding:10px;border-radius:6px;font-weight:bold}
+.about{text-align:center;padding:30px 20px;color:#ddd;line-height:1.8}
+footer{text-align:center;background:#080808;padding:25px;color:#aaa;border-top:2px solid #d6ad55}
+footer b{color:#e5bd68}
 </style>
 </head>
 <body>
 
 <header>
-<h1>SAHIR ENTERPRISE</h1>
-<p>আপনার বিশ্বস্ত মোবাইল শপ</p>
+<div class="logo">SAHIR ENTERPRISE</div>
+<p>YOUR TRUSTED MOBILE PHONE STORE</p>
 </header>
 
-<nav>HOME | MOBILE PHONES | CONTACT</nav>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Phones</a>
+<a href="#contact">Contact</a>
+</nav>
 
-<section class="hero">
-<h2>Welcome to Sahir Enterprise</h2>
-<p>আপনার পছন্দের মোবাইল ফোন কিনুন আমাদের কাছ থেকে।</p>
+<section class="hero" id="home">
+<h1>Premium Smartphones</h1>
+<p>আপনার পছন্দের স্মার্টফোন কিনুন সহজেই।<br>সেরা ফোন, আকর্ষণীয় দাম ও বিশ্বস্ত সার্ভিস।</p>
+<a href="#products">Explore Phones</a>
 </section>
 
-<div class="container">
-<h2>📱 আমাদের মোবাইল ফোন</h2>
+<h2 class="heading" id="products">Our Latest Phones</h2>
 
-<div class="products">
-
+<section class="products">
 <div class="card">
 <div class="phone">📱</div>
 <h3>Samsung Galaxy</h3>
-<p>স্মার্টফোন</p>
-<p class="price">৳ ১৫,০০০</p>
-<button onclick="order('Samsung Galaxy')">অর্ডার করুন</button>
+<p>Price: Contact Us</p>
+<a href="#" onclick="order('Samsung Galaxy')">Order Now</a>
 </div>
 
 <div class="card">
 <div class="phone">📱</div>
 <h3>iPhone</h3>
-<p>স্মার্টফোন</p>
-<p class="price">৳ ২৫,০০০</p>
-<button onclick="order('iPhone')">অর্ডার করুন</button>
+<p>Price: Contact Us</p>
+<a href="#" onclick="order('iPhone')">Order Now</a>
 </div>
 
-</div>
+<div class="card">
+<div class="phone">📱</div>
+<h3>Redmi</h3>
+<p>Price: Contact Us</p>
+<a href="#" onclick="order('Redmi')">Order Now</a>
 </div>
 
-<section class="contact">
-<h2>যোগাযোগ করুন</h2>
-<p>আপনার পছন্দের ফোন অর্ডার করতে WhatsApp করুন।</p>
-<button onclick="order('ফোন সম্পর্কে জানতে চাই')">
-WhatsApp যোগাযোগ
-</button>
+<div class="card">
+<div class="phone">📱</div>
+<h3>Realme</h3>
+<p>Price: Contact Us</p>
+<a href="#" onclick="order('Realme')">Order Now</a>
+</div>
+</section>
+
+<section class="about">
+<h2 class="heading">About Us</h2>
+<p>Sahir Enterprise-এ আপনাকে স্বাগতম।<br>আমাদের কাছ থেকে আপনার পছন্দের মোবাইল ফোন সম্পর্কে জানতে যোগাযোগ করুন।</p>
+</section>
+
+<section class="about" id="contact">
+<h2 class="heading">Contact Us</h2>
+<p>ফোন অর্ডার করতে WhatsApp-এ যোগাযোগ করুন।</p>
+<a href="https://wa.me/8801610044396" style="display:inline-block;background:#d6ad55;color:#111;padding:12px 22px;border-radius:7px;text-decoration:none;font-weight:bold">WhatsApp Contact</a>
 </section>
 
 <footer>
-<p>© 2026 Sahir Enterprise</p>
+<p>© 2026 <b>Sahir Enterprise</b></p>
 <p>All Rights Reserved</p>
 </footer>
 
 <script>
 function order(phone){
 let number="8801610044396";
-let message="আমি "+phone+" সম্পর্কে জানতে চাই।";
+let message="আমি "+phone+" কিনতে চাই। বিস্তারিত জানাবেন।";
 window.open("https://wa.me/"+number+"?text="+encodeURIComponent(message),"_blank");
 }
 </script>
 
 </body>
-</html>
+  </html>
