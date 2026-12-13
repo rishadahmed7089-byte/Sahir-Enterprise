@@ -12,7 +12,6 @@ header h1{color:#ffd700;font-size:30px;margin:5px}
 header p{margin:8px}
 .banner{text-align:center;color:#ffd700;padding:18px;font-size:20px}
 .search{display:block;width:90%;max-width:500px;margin:10px auto 20px;padding:14px;border:2px solid #d4af37;border-radius:25px;font-size:16px}
-.count{text-align:center;color:#ffd700;margin:15px}
 .products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px;max-width:1100px;margin:auto}
 .card{background:#202020;border:1px solid #b99a36;border-radius:12px;padding:10px;text-align:center}
 .phone-image{height:125px;background:#292929;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:65px;position:relative}
@@ -36,7 +35,7 @@ footer{text-align:center;padding:25px;background:#080808;margin-top:25px}
 <div class="banner">🔥 Premium Smartphone Collection 🔥</div>
 
 <input class="search" id="search" placeholder="🔍 ফোনের নাম লিখে খুঁজুন...">
-<div class="count" id="count">📱 মোট ১০০টি ফোন</div>
+
 <div class="products" id="products"></div>
 
 <footer>
@@ -49,8 +48,6 @@ footer{text-align:center;padding:25px;background:#080808;margin-top:25px}
 <script>
 const whatsappNumber = "8801610044396";
 
-// RAM ও ROM নমুনা হিসেবে দেওয়া হয়েছে।
-// বিক্রির আগে প্রতিটি ফোনের সঠিক ভ্যারিয়েন্ট বসাবেন।
 const phones = [
 "Samsung Galaxy S25 Ultra","Samsung Galaxy S25+","Samsung Galaxy S25","Samsung Galaxy S24 Ultra","Samsung Galaxy S24 FE",
 "Samsung Galaxy A56","Samsung Galaxy A36","Samsung Galaxy A26","Samsung Galaxy A16","Samsung Galaxy A06",
@@ -78,13 +75,13 @@ const products = document.getElementById("products");
 
 function showPhones(list){
  products.innerHTML="";
- document.getElementById("count").innerText="📱 পাওয়া গেছে: "+list.length+"টি ফোন";
 
  list.forEach((name)=>{
   const index=phones.indexOf(name)+1;
   const ram="8GB";
   const rom="128GB";
   const image="phone-"+index+".jpg";
+
   const message=encodeURIComponent(
    "আসসালামু আলাইকুম, আমি "+name+
    " ফোনটি অর্ডার করতে চাই। RAM: "+ram+" ROM: "+rom
